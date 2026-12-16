@@ -1,4 +1,20 @@
-﻿# OmniForge X
+# OmniForge X
+
+## Project Links
+
+| Resource | Link |
+|---|---|
+| GitHub Repository | https://github.com/snehassneha4578-collab/OmniForge-X |
+| Kaggle Model | https://www.kaggle.com/models/snehasece2027/omniforge-x |
+| Hugging Face LoRA Adapter | https://huggingface.co/sneha-embedded-ai/adaption_omniforge_x_engineering_impa |
+| Kaggle Demo Notebook | https://www.kaggle.com/code/snehasece2027/notebook0059acd3ba |
+| Adaption Augmented Dataset | https://adaptionlabs.ai/app/dataset/f71fc490-7acc-4195-b5c1-bb5a55d2d226 |
+| Adaption AutoScientist | https://adaptionlabs.ai/app/autoscientist |
+
+**Model status:** LoRA training completed. Independent CEIB evaluation is pending. The Kaggle model is currently private.
+
+---
+
 
 ### Cross-Domain Engineering Change Intelligence Model
 
