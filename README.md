@@ -2,11 +2,21 @@
 
 ### Cross-Domain Engineering Change Impact Intelligence
 
-\<p align="center">   \<strong>AI-Powered Engineering Research Project\</strong>\<br>   Connecting engineering domains through intelligent change-impact reasoning. \</p>
+<p align="center">
+  <strong>AI-Powered Engineering Research Project</strong><br>
+  Connecting engineering domains through intelligent change-impact reasoning.
+</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/AI-Engineering%20Intelligence-7C3AED?style=for-the-badge](https://img.shields.io/badge/AI-Engineering%20Intelligence-7C3AED?style=for-the-badge)" alt="AI Engineering Intelligence">   \<img src="[https://img.shields.io/badge/Model-Llama%203.3-2563EB?style=for-the-badge](https://img.shields.io/badge/Model-Llama%203.3-2563EB?style=for-the-badge)" alt="Llama 3.3">   \<img src="[https://img.shields.io/badge/Fine--Tuning-LoRA-0891B2?style=for-the-badge](https://img.shields.io/badge/Fine--Tuning-LoRA-0891B2?style=for-the-badge)" alt="LoRA Fine Tuning">   \<img src="[https://img.shields.io/badge/Challenge-HackCulture-DB2777?style=for-the-badge](https://img.shields.io/badge/Challenge-HackCulture-DB2777?style=for-the-badge)" alt="HackCulture"> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/AI-Engineering%20Intelligence-7C3AED?style=for-the-badge" alt="AI Engineering Intelligence">
+  <img src="https://img.shields.io/badge/Model-Llama%203.3-2563EB?style=for-the-badge" alt="Llama 3.3">
+  <img src="https://img.shields.io/badge/Fine--Tuning-LoRA-0891B2?style=for-the-badge" alt="LoRA Fine Tuning">
+  <img src="https://img.shields.io/badge/Challenge-HackCulture-DB2777?style=for-the-badge" alt="HackCulture">
+</p>
 
-\<p align="center">   \<img src="documentation/images/OmniForge_X_01_Project_Cover.png" alt="OmniForge X project cover" width="850"> \</p>
+<p align="center">
+  <img src="documentation/images/OmniForge_X_01_Project_Cover.png" alt="OmniForge X project cover" width="850">
+</p>
 
 ---
 
@@ -30,21 +40,272 @@ To explore an intelligent engineering assistant that helps engineers understand:
 - What assumptions or uncertainties remain?
 - Which verification checks should be considered?
 
-\<p align="center">
-&#x20; \<strong>From Engineering Change → Cross-Domain Impact → Explainable Reasoning → Verification\</strong>
-\</p>
+<p align="center">
+  <strong>From Engineering Change → Cross-Domain Impact → Explainable Reasoning → Verification</strong>
+</p>
 
 ## 📌 Project at a Glance
 
-| Project Information | Details                                             |
-| ------------------- | --------------------------------------------------- |
-| Project Name        | OmniForge X                                         |
-| Research Focus      | Cross-Domain Engineering Change Impact Intelligence |
-| Base Model          | Meta Llama 3.3 70B Instruct                         |
-| Fine-Tuning         | SFT + LoRA                                          |
-| Training Platform   | Adaption AutoScientist                              |
-| Benchmark           | CEIB                                                |
-| Challenge           | HackCulture – Adaptive Intelligence Challenge       |
+| Project Information | Details |
+|---|---|
+| Project Name | OmniForge X |
+| Research Focus | Cross-Domain Engineering Change Impact Intelligence |
+| Base Model | Meta Llama 3.3 70B Instruct |
+| Fine-Tuning | SFT + LoRA |
+| Training Platform | Adaption AutoScientist |
+| Benchmark | CEIB |
+| Challenge | HackCulture – Adaptive Intelligence Challenge |
 
 ---
 
+## 🌐 1. Connected Engineering Domains
+
+Engineering systems rarely operate independently. A change introduced in one domain may influence the behaviour, performance, reliability, or constraints of other connected domains.
+
+OmniForge X focuses on exploring relationships across six engineering domains.
+
+<p align="center">
+  <img src="documentation/images/OmniForge_X_02_Engineering_Domains.png" alt="Six interconnected engineering domains" width="850">
+</p>
+
+### Engineering domains covered
+
+| Domain | Engineering areas |
+|---|---|
+| ⚡ Electronics & Electrical Systems | Power systems, circuits, electrical interfaces |
+| 🔌 Embedded Systems | Microcontrollers, firmware, peripherals |
+| 🧩 Digital Hardware / VLSI | RTL, timing, hardware architecture |
+| ⚙️ Mechanical Systems | Thermal behaviour, physical constraints |
+| 📡 Wireless Communications | Signal behaviour, communication links |
+| ⏱️ Real-Time Control Systems | Scheduling, latency, control response |
+
+**Core idea:** Understand how an engineering change in one domain may create potential direct or indirect impacts across connected domains.
+
+## 🔍 2. Engineering Change Impact Analysis
+
+A central objective of OmniForge X is to explore how engineering changes can be analyzed beyond their immediate domain.
+
+### Illustrative engineering scenario
+
+Consider an embedded controller whose operating clock frequency is increased.
+
+Although the change is introduced at the controller level, it may require investigation across multiple engineering areas.
+
+<p align="center">
+  <img src="documentation/images/OmniForge_X_03_Impact_Analysis.png" alt="Illustrative engineering change impact analysis" width="850">
+</p>
+
+### Potential impact areas
+
+- **Power consumption:** Investigate whether increased switching activity affects power requirements.
+- **Thermal behaviour:** Examine whether additional power dissipation creates thermal concerns.
+- **Signal timing:** Review timing constraints and interface behaviour.
+- **Communication reliability:** Investigate effects on communication timing and coordination.
+- **Hardware compatibility:** Check whether connected hardware supports the revised operating conditions.
+- **Real-time performance:** Evaluate scheduling, latency, and timing requirements.
+
+These are illustrative engineering considerations, not verified predictions generated by the trained model.
+
+## 🧠 3. AI Model Architecture
+
+OmniForge X uses **Meta Llama 3.3 70B Instruct** as its base language model and applies supervised fine-tuning with Low-Rank Adaptation to explore domain-focused engineering reasoning.
+
+<p align="center">
+  <img src="documentation/images/OmniForge_X_04_AI_Model_Architecture.png" alt="OmniForge X AI model architecture and LoRA fine-tuning" width="850">
+</p>
+
+### Fine-tuning approach
+
+**Base Model → Supervised Fine-Tuning → LoRA Adaptation → Engineering-Focused Model Adapter**
+
+The approach uses:
+
+- **Base model:** Meta Llama 3.3 70B Instruct.
+- **SFT:** Supervised Fine-Tuning using engineering-focused instruction/response examples.
+- **LoRA:** Parameter-efficient adaptation through trainable low-rank matrices.
+- **Adapter:** Stores learned adaptation parameters separately from the original base model.
+
+### Training configuration
+
+| Parameter | Configuration |
+|---|---|
+| Base model | Llama 3.3 70B Instruct |
+| Fine-tuning method | SFT + LoRA |
+| LoRA rank | 16 |
+| LoRA alpha | 32 |
+| Training epochs | 2 |
+| Learning rate | 0.0001 |
+
+LoRA enables parameter-efficient fine-tuning without requiring the entire base model to be retrained.
+
+## 📚 4. Dataset & Training
+
+The project uses an engineering-focused instruction/response dataset prepared for cross-domain change-impact reasoning.
+
+<p align="center">
+  <img src="documentation/images/OmniForge_X_05_Dataset_Training.png" alt="OmniForge X dataset preparation and model training" width="850">
+</p>
+
+### Dataset overview
+
+The augmented dataset displayed **19,910 rows** on the Adaption platform.
+
+The dataset is intended to support engineering-focused reasoning involving:
+
+- Cross-domain engineering relationships.
+- Engineering change descriptions.
+- Potential impact identification.
+- Cause-and-effect explanations.
+- Engineering assumptions and constraints.
+- Verification-oriented responses.
+
+### Training workflow
+
+1. Prepare engineering instruction/response examples.
+2. Organize cross-domain engineering scenarios.
+3. Configure supervised fine-tuning.
+4. Apply LoRA adaptation.
+5. Execute the training experiment.
+6. Review available training-platform metrics.
+7. Prepare independent benchmark evaluation.
+
+The displayed row count is platform-reported and does not imply that every example has been independently validated.
+
+## 📊 5. CEIB Benchmark & Evaluation
+
+The **Cross-Domain Engineering Impact Benchmark (CEIB)** is designed to assess engineering change-impact reasoning through defined scenarios and blind prompts.
+
+<p align="center">
+  <img src="documentation/images/OmniForge_X_06_CEIB_Benchmark.png" alt="CEIB benchmark and evaluation" width="850">
+</p>
+
+### Rule-based baseline evaluation
+
+The current baseline evaluation contains 20 scenarios and 20 blind prompts.
+
+| Evaluation Metric | Baseline Result |
+|---|---:|
+| Precision | 0.5854 |
+| Recall | 0.7273 |
+| F1-score | 0.6486 |
+| Exact Match | 1/20 (5%) |
+| Scenarios | 20 |
+| Blind Prompts | 20 |
+
+### Evaluation status
+
+The results above represent the **rule-based baseline**, not the fine-tuned OmniForge X model.
+
+Independent inference and CEIB evaluation of the trained model are pending. Therefore, no comparative model-performance or accuracy claim is made at this stage.
+
+## 🔄 6. System Workflow
+
+OmniForge X follows a structured engineering reasoning workflow intended to organize the analysis of an engineering change.
+
+<p align="center">
+  <img src="documentation/images/OmniForge_X_07_System_Workflow.png" alt="OmniForge X system workflow" width="850">
+</p>
+
+### Workflow stages
+
+| Stage | Purpose |
+|---|---|
+| 1. Engineering Change Input | Receive the proposed engineering change. |
+| 2. Context Analysis | Understand the affected system and available information. |
+| 3. Potential Impact Identification | Identify possible direct and indirect impacts. |
+| 4. Cross-Domain Reasoning | Explore relationships across engineering domains. |
+| 5. Assumptions & Uncertainty | Highlight missing information and uncertain conclusions. |
+| 6. Verification Checks | Suggest engineering checks for further investigation. |
+| 7. Human Engineering Review | Require engineering assessment and validation. |
+
+**Workflow principle:**
+
+<p align="center">
+  <strong>Engineering Change → Context → Impact → Reasoning → Verification → Human Review</strong>
+</p>
+
+The workflow is intended to support traceable analysis rather than replace engineering judgment.
+
+## 🛠️ 7. Technology Stack & Resources
+
+The project combines large language model adaptation, engineering-focused datasets, evaluation concepts, and development platforms.
+
+<p align="center">
+  <img src="documentation/images/OmniForge_X_08_Technology_Resources.png" alt="OmniForge X technology stack and project resources" width="850">
+</p>
+
+### Technologies and platforms
+
+| Technology / Platform | Role in the Project |
+|---|---|
+| Meta Llama 3.3 70B Instruct | Base language model |
+| Python | Data and model development |
+| Supervised Fine-Tuning | Instruction-based model adaptation |
+| LoRA / PEFT | Parameter-efficient fine-tuning |
+| Adaption AutoScientist | Training platform |
+| CEIB | Engineering impact evaluation |
+| GitHub | Source code and documentation |
+| Hugging Face | Model adapter hosting |
+| Kaggle | Notebook and model resources |
+
+## 🔗 8. Project Links
+
+Explore the project repositories, model resources, dataset, and training platform.
+
+| Resource | Project Link |
+|---|---|
+| 💻 GitHub Repository | [OmniForge X – Source Code](https://github.com/snehassneha4578-collab/OmniForge-X) |
+| 🤗 Hugging Face Adapter | [View Fine-Tuned Adapter](https://huggingface.co/sneha-embedded-ai/adaption_omniforge_x_engineering_impa) |
+| 📊 Kaggle Model | [OmniForge X Model](https://www.kaggle.com/models/snehasece2027/omniforge-x) |
+| 📓 Kaggle Notebook | [Project Notebook](https://www.kaggle.com/code/snehasece2027/notebook0059acd3ba) |
+| 📚 Adaption Dataset | [Augmented Dataset](https://adaptionlabs.ai/app/dataset/f71fc490-7acc-4195-b5c1-bb5a55d2d226) |
+| ⚙️ Adaption AutoScientist | [Training Platform](https://adaptionlabs.ai/app/autoscientist) |
+
+**Availability note:** The Kaggle model is currently private.
+
+## 📌 9. Current Project Status
+
+The following table distinguishes completed project work from evaluation that remains pending.
+
+| Component | Current Status |
+|---|---|
+| Dataset preparation | Completed |
+| SFT + LoRA training | Completed |
+| Adapter repository | Available |
+| GitHub documentation | Published |
+| Eight project visuals | Published |
+| CEIB rule-based baseline | Completed |
+| Independent model inference | Pending |
+| Independent CEIB model evaluation | Pending |
+
+## 🔮 10. Future Scope
+
+Potential future development directions include:
+
+- Complete independent model inference and CEIB evaluation.
+- Improve cross-domain engineering reasoning.
+- Evaluate impact identification and cause-and-effect explanations.
+- Strengthen uncertainty and assumption reporting.
+- Expand the range of engineering scenarios.
+- Explore integration with engineering design and verification workflows.
+- Introduce human-reviewed evaluation and feedback.
+- Investigate structured engineering knowledge integration.
+
+## ⚠️ Research & Validation Note
+
+OmniForge X is an engineering research prototype. Its potential impact explanations and verification suggestions require review by qualified engineers.
+
+Independent evaluation of the fine-tuned model is pending. The reported baseline metrics belong to the rule-based benchmark baseline and should not be interpreted as trained-model performance.
+
+The project does not claim production readiness or independently validated model accuracy.
+
+---
+
+<p align="center">
+  <strong>🚀 OMNIFORGE X</strong><br>
+  <em>Connecting Engineering Domains. Exploring Intelligent Impact Reasoning.</em>
+</p>
+
+<p align="center">
+  Built for the <strong>HackCulture – Adaptive Intelligence Challenge</strong>.
+</p>
