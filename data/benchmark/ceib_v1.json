@@ -1,0 +1,170 @@
+﻿{
+  "benchmark_name": "Cross-Domain Engineering Impact Benchmark",
+  "short_name": "CEIB",
+  "version": "1.0",
+  "purpose": "Evaluate engineering change impact reasoning across connected technical domains.",
+  "usage": "evaluation_only",
+  "important_note": "Reference labels are curated evaluation expectations, not universal engineering standards. Actual impacts depend on system specifications and operating conditions.",
+  "scenarios": [
+    {
+      "id": "CEIB-001",
+      "component": "Embedded controller",
+      "modification": "Increase clock frequency from 100 MHz to 150 MHz.",
+      "expected_domains": ["VLSI and Digital Hardware", "Embedded Systems", "Communication Systems", "Electrical and Power", "Thermal Engineering"],
+      "verification_checks": ["Check setup and hold timing.", "Verify peripheral clock limits.", "Check interface timing.", "Evaluate dynamic power and temperature."],
+      "uncertainties": ["Supply voltage and switched capacitance are not provided.", "Actual thermal behavior depends on workload and cooling."]
+    },
+    {
+      "id": "CEIB-002",
+      "component": "Digital circuit power supply",
+      "modification": "Reduce the supply voltage from 3.3 V to 2.8 V.",
+      "expected_domains": ["Electrical and Power", "VLSI and Digital Hardware", "Embedded Systems"],
+      "verification_checks": ["Check minimum operating voltage of every component.", "Verify logic-level compatibility.", "Check timing at the new voltage.", "Measure regulator behavior."],
+      "uncertainties": ["Component part numbers and voltage tolerances are not provided."]
+    },
+    {
+      "id": "CEIB-003",
+      "component": "Sensor data acquisition system",
+      "modification": "Reduce ADC sampling frequency from 20 kS/s to 8 kS/s.",
+      "expected_domains": ["Signal Processing", "Embedded Systems", "Electrical and Electronics Engineering"],
+      "verification_checks": ["Compare sampling rate with signal bandwidth.", "Check Nyquist and anti-aliasing requirements.", "Verify ADC configuration.", "Evaluate data-processing load."],
+      "uncertainties": ["Input signal bandwidth and filter response are unknown."]
+    },
+    {
+      "id": "CEIB-004",
+      "component": "PWM motor controller",
+      "modification": "Increase PWM switching frequency from 10 kHz to 25 kHz.",
+      "expected_domains": ["Embedded Systems", "Electrical and Power", "Signal Processing", "Thermal Engineering"],
+      "verification_checks": ["Verify timer resolution.", "Check switching losses.", "Evaluate current ripple and motor response.", "Measure component temperature."],
+      "uncertainties": ["Motor parameters and switching-device characteristics are unknown."]
+    },
+    {
+      "id": "CEIB-005",
+      "component": "SPI sensor interface",
+      "modification": "Increase SPI clock from 4 MHz to 12 MHz.",
+      "expected_domains": ["Embedded Systems", "VLSI and Digital Hardware", "Communication Systems"],
+      "verification_checks": ["Check sensor maximum SPI clock.", "Verify setup and hold timing.", "Inspect signal integrity.", "Test communication error rate."],
+      "uncertainties": ["Sensor specification, wiring length and loading are unknown."]
+    },
+    {
+      "id": "CEIB-006",
+      "component": "DC motor drive",
+      "modification": "Increase the mechanical load applied to the motor.",
+      "expected_domains": ["Mechanical Engineering", "Electrical and Power", "Embedded Systems", "Thermal Engineering"],
+      "verification_checks": ["Measure motor current and speed.", "Check torque requirements.", "Evaluate winding temperature.", "Verify controller current limits."],
+      "uncertainties": ["Load torque and motor ratings are not provided."]
+    },
+    {
+      "id": "CEIB-007",
+      "component": "Power electronics heat sink",
+      "modification": "Remove the existing heat sink from a power switching device.",
+      "expected_domains": ["Thermal Engineering", "Electrical and Power", "Mechanical Engineering"],
+      "verification_checks": ["Determine device power dissipation.", "Evaluate junction-to-ambient thermal resistance.", "Measure device temperature under load.", "Check manufacturer temperature limits."],
+      "uncertainties": ["Device losses, thermal resistance and ambient temperature are unknown."]
+    },
+    {
+      "id": "CEIB-008",
+      "component": "Battery-powered embedded system",
+      "modification": "Replace a 3000 mAh battery with a 2000 mAh battery.",
+      "expected_domains": ["Electrical and Power", "Embedded Systems", "Thermal Engineering"],
+      "verification_checks": ["Estimate runtime using measured average current.", "Check battery voltage range.", "Verify peak current capability.", "Review charging and protection requirements."],
+      "uncertainties": ["Battery chemistry, discharge rating and system current profile are unknown."]
+    },
+    {
+      "id": "CEIB-009",
+      "component": "Temperature sensor",
+      "modification": "Move the sensor closer to a heat-generating processor.",
+      "expected_domains": ["Thermal Engineering", "Embedded Systems", "Mechanical Engineering"],
+      "verification_checks": ["Compare sensor reading with the intended measurement location.", "Check thermal contact and response time.", "Evaluate calibration and placement effects."],
+      "uncertainties": ["Physical distance, airflow and sensor mounting are unknown."]
+    },
+    {
+      "id": "CEIB-010",
+      "component": "Serial communication link",
+      "modification": "Increase UART baud rate from 9600 to 115200.",
+      "expected_domains": ["Communication Systems", "Embedded Systems", "Signal Processing"],
+      "verification_checks": ["Verify both endpoints support the baud rate.", "Check clock accuracy and baud-rate error.", "Test framing and communication errors.", "Inspect signal quality."],
+      "uncertainties": ["Clock tolerances, cable characteristics and endpoint specifications are unknown."]
+    },
+    {
+      "id": "CEIB-011",
+      "component": "FPGA signal-processing pipeline",
+      "modification": "Add three pipeline stages to the processing path.",
+      "expected_domains": ["VLSI and Digital Hardware", "Signal Processing", "Embedded Systems"],
+      "verification_checks": ["Recheck clock timing.", "Measure pipeline latency.", "Verify throughput and data alignment.", "Check reset and control behavior."],
+      "uncertainties": ["Clock frequency, pipeline architecture and interface requirements are unknown."]
+    },
+    {
+      "id": "CEIB-012",
+      "component": "DC-DC converter",
+      "modification": "Increase converter switching frequency from 100 kHz to 250 kHz.",
+      "expected_domains": ["Electrical and Power", "Thermal Engineering", "Signal Processing"],
+      "verification_checks": ["Evaluate switching losses.", "Check inductor and capacitor ripple.", "Verify controller operating limits.", "Measure EMI and temperature."],
+      "uncertainties": ["Converter topology, components and operating load are unknown."]
+    },
+    {
+      "id": "CEIB-013",
+      "component": "Cooling fan",
+      "modification": "Reduce fan speed from 3000 RPM to 1800 RPM.",
+      "expected_domains": ["Mechanical Engineering", "Thermal Engineering", "Electrical and Power"],
+      "verification_checks": ["Measure airflow.", "Measure system temperatures.", "Check cooling requirements under maximum load.", "Verify fan operating characteristics."],
+      "uncertainties": ["Fan curve, enclosure geometry and heat load are unknown."]
+    },
+    {
+      "id": "CEIB-014",
+      "component": "High-speed digital cable",
+      "modification": "Increase cable length from 0.5 m to 3 m.",
+      "expected_domains": ["Communication Systems", "Signal Processing", "Electrical and Electronics Engineering"],
+      "verification_checks": ["Evaluate attenuation and reflections.", "Check impedance matching.", "Measure signal rise time and eye quality.", "Test communication reliability."],
+      "uncertainties": ["Cable type, data rate, impedance and termination are unknown."]
+    },
+    {
+      "id": "CEIB-015",
+      "component": "Microcontroller sleep configuration",
+      "modification": "Change from light sleep to deep sleep between sensor readings.",
+      "expected_domains": ["Embedded Systems", "Electrical and Power", "Real-Time Control Software"],
+      "verification_checks": ["Measure sleep current.", "Measure wake-up latency.", "Verify retained state and peripheral restoration.", "Check sampling schedule requirements."],
+      "uncertainties": ["Microcontroller model, wake sources and timing requirements are unknown."]
+    },
+    {
+      "id": "CEIB-016",
+      "component": "Reference oscillator",
+      "modification": "Replace an oscillator with 20 ppm frequency tolerance with one rated at 50 ppm.",
+      "expected_domains": ["VLSI and Digital Hardware", "Communication Systems", "Embedded Systems"],
+      "verification_checks": ["Check system clock tolerance budget.", "Evaluate communication baud-rate error.", "Verify timing requirements.", "Review temperature and aging characteristics."],
+      "uncertainties": ["System timing budget and oscillator operating conditions are unknown."]
+    },
+    {
+      "id": "CEIB-017",
+      "component": "Electronic enclosure",
+      "modification": "Reduce the number and size of enclosure ventilation openings.",
+      "expected_domains": ["Mechanical Engineering", "Thermal Engineering", "Electrical and Power"],
+      "verification_checks": ["Evaluate airflow changes.", "Measure internal temperatures.", "Check component temperature limits.", "Review enclosure mechanical requirements."],
+      "uncertainties": ["Enclosure geometry, heat load and cooling arrangement are unknown."]
+    },
+    {
+      "id": "CEIB-018",
+      "component": "Motor bearing",
+      "modification": "Introduce increased bearing friction through a change in bearing condition.",
+      "expected_domains": ["Mechanical Engineering", "Electrical and Power", "Thermal Engineering", "Signal Processing"],
+      "verification_checks": ["Measure vibration and noise.", "Monitor motor current.", "Measure bearing temperature.", "Inspect rotational speed and mechanical wear."],
+      "uncertainties": ["Friction level, bearing type and operating load are unknown."]
+    },
+    {
+      "id": "CEIB-019",
+      "component": "Digital circuit ground connection",
+      "modification": "Increase ground-path impedance.",
+      "expected_domains": ["Electrical and Power", "VLSI and Digital Hardware", "Communication Systems"],
+      "verification_checks": ["Measure ground voltage differences.", "Check return-current paths.", "Inspect noise and signal integrity.", "Verify grounding requirements."],
+      "uncertainties": ["Ground impedance versus frequency and circuit layout are unknown."]
+    },
+    {
+      "id": "CEIB-020",
+      "component": "Closed-loop motor controller",
+      "modification": "Increase control-loop sampling interval from 1 ms to 5 ms.",
+      "expected_domains": ["Real-Time Control Software", "Embedded Systems", "Signal Processing", "Mechanical Engineering"],
+      "verification_checks": ["Evaluate control-loop stability.", "Check response time and overshoot.", "Verify sampling and computational deadlines.", "Test performance under changing loads."],
+      "uncertainties": ["Plant dynamics, controller design and stability margins are unknown."]
+    }
+  ]
+}

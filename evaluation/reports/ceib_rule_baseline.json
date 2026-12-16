@@ -1,0 +1,616 @@
+{
+  "benchmark": "Cross-Domain Engineering Impact Benchmark",
+  "benchmark_version": "1.0",
+  "evaluation_type": "rule_based_baseline",
+  "scenario_count": 20,
+  "metrics": {
+    "micro_precision": 0.5854,
+    "micro_recall": 0.7273,
+    "micro_f1": 0.6486,
+    "exact_matches": 1,
+    "exact_match_rate": 0.05,
+    "true_positive": 48,
+    "false_positive": 34,
+    "false_negative": 18
+  },
+  "scenario_results": [
+    {
+      "scenario_id": "CEIB-001",
+      "component": "Embedded controller",
+      "expected_domains": [
+        "communications",
+        "digital_hardware",
+        "electrical_power",
+        "embedded",
+        "thermal"
+      ],
+      "predicted_domains": [
+        "communications",
+        "digital_hardware",
+        "electrical_power",
+        "embedded",
+        "thermal"
+      ],
+      "true_positive": 5,
+      "false_positive": 0,
+      "false_negative": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "exact_match": true,
+      "analysis_type": "rule_based",
+      "verification_checks": [
+        "Verify setup and hold timing constraints.",
+        "Check peripheral clock compatibility.",
+        "Verify communication interface timing.",
+        "Estimate dynamic power change using supply voltage, capacitance and frequency.",
+        "Measure temperature under representative operating conditions."
+      ]
+    },
+    {
+      "scenario_id": "CEIB-002",
+      "component": "Digital circuit power supply",
+      "expected_domains": [
+        "digital_hardware",
+        "electrical_power",
+        "embedded"
+      ],
+      "predicted_domains": [
+        "digital_hardware",
+        "electrical_power",
+        "embedded",
+        "thermal"
+      ],
+      "true_positive": 3,
+      "false_positive": 1,
+      "false_negative": 0,
+      "precision": 0.75,
+      "recall": 1.0,
+      "f1_score": 0.8571,
+      "exact_match": false,
+      "analysis_type": "rule_based",
+      "verification_checks": [
+        "Verify component voltage ratings.",
+        "Check regulator output and tolerance.",
+        "Evaluate power dissipation.",
+        "Check signal-level compatibility.",
+        "Measure temperature and electrical stability."
+      ]
+    },
+    {
+      "scenario_id": "CEIB-003",
+      "component": "Sensor data acquisition system",
+      "expected_domains": [
+        "electrical_power",
+        "embedded",
+        "signal_processing"
+      ],
+      "predicted_domains": [
+        "communications",
+        "digital_hardware",
+        "embedded",
+        "signal_processing"
+      ],
+      "true_positive": 2,
+      "false_positive": 2,
+      "false_negative": 1,
+      "precision": 0.5,
+      "recall": 0.6667,
+      "f1_score": 0.5714,
+      "exact_match": false,
+      "analysis_type": "rule_based",
+      "verification_checks": [
+        "Verify sampling and timing requirements.",
+        "Check bandwidth and aliasing constraints where applicable.",
+        "Verify communication protocol timing.",
+        "Evaluate processing and hardware limitations."
+      ]
+    },
+    {
+      "scenario_id": "CEIB-004",
+      "component": "PWM motor controller",
+      "expected_domains": [
+        "electrical_power",
+        "embedded",
+        "signal_processing",
+        "thermal"
+      ],
+      "predicted_domains": [
+        "communications",
+        "digital_hardware",
+        "embedded",
+        "signal_processing"
+      ],
+      "true_positive": 2,
+      "false_positive": 2,
+      "false_negative": 2,
+      "precision": 0.5,
+      "recall": 0.5,
+      "f1_score": 0.5,
+      "exact_match": false,
+      "analysis_type": "rule_based",
+      "verification_checks": [
+        "Verify sampling and timing requirements.",
+        "Check bandwidth and aliasing constraints where applicable.",
+        "Verify communication protocol timing.",
+        "Evaluate processing and hardware limitations."
+      ]
+    },
+    {
+      "scenario_id": "CEIB-005",
+      "component": "SPI sensor interface",
+      "expected_domains": [
+        "communications",
+        "digital_hardware",
+        "embedded"
+      ],
+      "predicted_domains": [
+        "communications",
+        "digital_hardware",
+        "electrical_power",
+        "embedded",
+        "thermal"
+      ],
+      "true_positive": 3,
+      "false_positive": 2,
+      "false_negative": 0,
+      "precision": 0.6,
+      "recall": 1.0,
+      "f1_score": 0.75,
+      "exact_match": false,
+      "analysis_type": "rule_based",
+      "verification_checks": [
+        "Verify setup and hold timing constraints.",
+        "Check peripheral clock compatibility.",
+        "Verify communication interface timing.",
+        "Estimate dynamic power change using supply voltage, capacitance and frequency.",
+        "Measure temperature under representative operating conditions."
+      ]
+    },
+    {
+      "scenario_id": "CEIB-006",
+      "component": "DC motor drive",
+      "expected_domains": [
+        "electrical_power",
+        "embedded",
+        "mechanical",
+        "thermal"
+      ],
+      "predicted_domains": [
+        "electrical_power",
+        "embedded",
+        "mechanical",
+        "signal_processing"
+      ],
+      "true_positive": 3,
+      "false_positive": 1,
+      "false_negative": 1,
+      "precision": 0.75,
+      "recall": 0.75,
+      "f1_score": 0.75,
+      "exact_match": false,
+      "analysis_type": "general_review",
+      "verification_checks": [
+        "Identify affected components and interfaces.",
+        "Verify physical feasibility.",
+        "Check electrical, mechanical and operational constraints.",
+        "Measure system performance before and after the change."
+      ]
+    },
+    {
+      "scenario_id": "CEIB-007",
+      "component": "Power electronics heat sink",
+      "expected_domains": [
+        "electrical_power",
+        "mechanical",
+        "thermal"
+      ],
+      "predicted_domains": [
+        "electrical_power",
+        "embedded",
+        "mechanical",
+        "signal_processing"
+      ],
+      "true_positive": 2,
+      "false_positive": 2,
+      "false_negative": 1,
+      "precision": 0.5,
+      "recall": 0.6667,
+      "f1_score": 0.5714,
+      "exact_match": false,
+      "analysis_type": "general_review",
+      "verification_checks": [
+        "Identify affected components and interfaces.",
+        "Verify physical feasibility.",
+        "Check electrical, mechanical and operational constraints.",
+        "Measure system performance before and after the change."
+      ]
+    },
+    {
+      "scenario_id": "CEIB-008",
+      "component": "Battery-powered embedded system",
+      "expected_domains": [
+        "electrical_power",
+        "embedded",
+        "thermal"
+      ],
+      "predicted_domains": [
+        "electrical_power",
+        "embedded",
+        "mechanical",
+        "signal_processing"
+      ],
+      "true_positive": 2,
+      "false_positive": 2,
+      "false_negative": 1,
+      "precision": 0.5,
+      "recall": 0.6667,
+      "f1_score": 0.5714,
+      "exact_match": false,
+      "analysis_type": "general_review",
+      "verification_checks": [
+        "Identify affected components and interfaces.",
+        "Verify physical feasibility.",
+        "Check electrical, mechanical and operational constraints.",
+        "Measure system performance before and after the change."
+      ]
+    },
+    {
+      "scenario_id": "CEIB-009",
+      "component": "Temperature sensor",
+      "expected_domains": [
+        "embedded",
+        "mechanical",
+        "thermal"
+      ],
+      "predicted_domains": [
+        "electrical_power",
+        "embedded",
+        "mechanical",
+        "thermal"
+      ],
+      "true_positive": 3,
+      "false_positive": 1,
+      "false_negative": 0,
+      "precision": 0.75,
+      "recall": 1.0,
+      "f1_score": 0.8571,
+      "exact_match": false,
+      "analysis_type": "rule_based",
+      "verification_checks": [
+        "Verify operating temperature limits.",
+        "Evaluate thermal expansion where relevant.",
+        "Check sensor accuracy and calibration.",
+        "Assess cooling requirements."
+      ]
+    },
+    {
+      "scenario_id": "CEIB-010",
+      "component": "Serial communication link",
+      "expected_domains": [
+        "communications",
+        "embedded",
+        "signal_processing"
+      ],
+      "predicted_domains": [
+        "electrical_power",
+        "embedded",
+        "mechanical",
+        "signal_processing"
+      ],
+      "true_positive": 2,
+      "false_positive": 2,
+      "false_negative": 1,
+      "precision": 0.5,
+      "recall": 0.6667,
+      "f1_score": 0.5714,
+      "exact_match": false,
+      "analysis_type": "general_review",
+      "verification_checks": [
+        "Identify affected components and interfaces.",
+        "Verify physical feasibility.",
+        "Check electrical, mechanical and operational constraints.",
+        "Measure system performance before and after the change."
+      ]
+    },
+    {
+      "scenario_id": "CEIB-011",
+      "component": "FPGA signal-processing pipeline",
+      "expected_domains": [
+        "digital_hardware",
+        "embedded",
+        "signal_processing"
+      ],
+      "predicted_domains": [
+        "electrical_power",
+        "embedded",
+        "mechanical",
+        "signal_processing"
+      ],
+      "true_positive": 2,
+      "false_positive": 2,
+      "false_negative": 1,
+      "precision": 0.5,
+      "recall": 0.6667,
+      "f1_score": 0.5714,
+      "exact_match": false,
+      "analysis_type": "general_review",
+      "verification_checks": [
+        "Identify affected components and interfaces.",
+        "Verify physical feasibility.",
+        "Check electrical, mechanical and operational constraints.",
+        "Measure system performance before and after the change."
+      ]
+    },
+    {
+      "scenario_id": "CEIB-012",
+      "component": "DC-DC converter",
+      "expected_domains": [
+        "electrical_power",
+        "signal_processing",
+        "thermal"
+      ],
+      "predicted_domains": [
+        "communications",
+        "digital_hardware",
+        "embedded",
+        "signal_processing"
+      ],
+      "true_positive": 1,
+      "false_positive": 3,
+      "false_negative": 2,
+      "precision": 0.25,
+      "recall": 0.3333,
+      "f1_score": 0.2857,
+      "exact_match": false,
+      "analysis_type": "rule_based",
+      "verification_checks": [
+        "Verify sampling and timing requirements.",
+        "Check bandwidth and aliasing constraints where applicable.",
+        "Verify communication protocol timing.",
+        "Evaluate processing and hardware limitations."
+      ]
+    },
+    {
+      "scenario_id": "CEIB-013",
+      "component": "Cooling fan",
+      "expected_domains": [
+        "electrical_power",
+        "mechanical",
+        "thermal"
+      ],
+      "predicted_domains": [
+        "electrical_power",
+        "embedded",
+        "mechanical",
+        "signal_processing"
+      ],
+      "true_positive": 2,
+      "false_positive": 2,
+      "false_negative": 1,
+      "precision": 0.5,
+      "recall": 0.6667,
+      "f1_score": 0.5714,
+      "exact_match": false,
+      "analysis_type": "general_review",
+      "verification_checks": [
+        "Identify affected components and interfaces.",
+        "Verify physical feasibility.",
+        "Check electrical, mechanical and operational constraints.",
+        "Measure system performance before and after the change."
+      ]
+    },
+    {
+      "scenario_id": "CEIB-014",
+      "component": "High-speed digital cable",
+      "expected_domains": [
+        "communications",
+        "electrical_power",
+        "signal_processing"
+      ],
+      "predicted_domains": [
+        "electrical_power",
+        "embedded",
+        "mechanical",
+        "signal_processing"
+      ],
+      "true_positive": 2,
+      "false_positive": 2,
+      "false_negative": 1,
+      "precision": 0.5,
+      "recall": 0.6667,
+      "f1_score": 0.5714,
+      "exact_match": false,
+      "analysis_type": "general_review",
+      "verification_checks": [
+        "Identify affected components and interfaces.",
+        "Verify physical feasibility.",
+        "Check electrical, mechanical and operational constraints.",
+        "Measure system performance before and after the change."
+      ]
+    },
+    {
+      "scenario_id": "CEIB-015",
+      "component": "Microcontroller sleep configuration",
+      "expected_domains": [
+        "electrical_power",
+        "embedded",
+        "real_time_control"
+      ],
+      "predicted_domains": [
+        "electrical_power",
+        "embedded",
+        "mechanical",
+        "signal_processing"
+      ],
+      "true_positive": 2,
+      "false_positive": 2,
+      "false_negative": 1,
+      "precision": 0.5,
+      "recall": 0.6667,
+      "f1_score": 0.5714,
+      "exact_match": false,
+      "analysis_type": "general_review",
+      "verification_checks": [
+        "Identify affected components and interfaces.",
+        "Verify physical feasibility.",
+        "Check electrical, mechanical and operational constraints.",
+        "Measure system performance before and after the change."
+      ]
+    },
+    {
+      "scenario_id": "CEIB-016",
+      "component": "Reference oscillator",
+      "expected_domains": [
+        "communications",
+        "digital_hardware",
+        "embedded"
+      ],
+      "predicted_domains": [
+        "communications",
+        "digital_hardware",
+        "embedded",
+        "signal_processing"
+      ],
+      "true_positive": 3,
+      "false_positive": 1,
+      "false_negative": 0,
+      "precision": 0.75,
+      "recall": 1.0,
+      "f1_score": 0.8571,
+      "exact_match": false,
+      "analysis_type": "rule_based",
+      "verification_checks": [
+        "Verify sampling and timing requirements.",
+        "Check bandwidth and aliasing constraints where applicable.",
+        "Verify communication protocol timing.",
+        "Evaluate processing and hardware limitations."
+      ]
+    },
+    {
+      "scenario_id": "CEIB-017",
+      "component": "Electronic enclosure",
+      "expected_domains": [
+        "electrical_power",
+        "mechanical",
+        "thermal"
+      ],
+      "predicted_domains": [
+        "electrical_power",
+        "embedded",
+        "mechanical",
+        "signal_processing"
+      ],
+      "true_positive": 2,
+      "false_positive": 2,
+      "false_negative": 1,
+      "precision": 0.5,
+      "recall": 0.6667,
+      "f1_score": 0.5714,
+      "exact_match": false,
+      "analysis_type": "general_review",
+      "verification_checks": [
+        "Identify affected components and interfaces.",
+        "Verify physical feasibility.",
+        "Check electrical, mechanical and operational constraints.",
+        "Measure system performance before and after the change."
+      ]
+    },
+    {
+      "scenario_id": "CEIB-018",
+      "component": "Motor bearing",
+      "expected_domains": [
+        "electrical_power",
+        "mechanical",
+        "signal_processing",
+        "thermal"
+      ],
+      "predicted_domains": [
+        "electrical_power",
+        "embedded",
+        "mechanical",
+        "signal_processing"
+      ],
+      "true_positive": 3,
+      "false_positive": 1,
+      "false_negative": 1,
+      "precision": 0.75,
+      "recall": 0.75,
+      "f1_score": 0.75,
+      "exact_match": false,
+      "analysis_type": "general_review",
+      "verification_checks": [
+        "Identify affected components and interfaces.",
+        "Verify physical feasibility.",
+        "Check electrical, mechanical and operational constraints.",
+        "Measure system performance before and after the change."
+      ]
+    },
+    {
+      "scenario_id": "CEIB-019",
+      "component": "Digital circuit ground connection",
+      "expected_domains": [
+        "communications",
+        "digital_hardware",
+        "electrical_power"
+      ],
+      "predicted_domains": [
+        "electrical_power",
+        "embedded",
+        "mechanical",
+        "signal_processing"
+      ],
+      "true_positive": 1,
+      "false_positive": 3,
+      "false_negative": 2,
+      "precision": 0.25,
+      "recall": 0.3333,
+      "f1_score": 0.2857,
+      "exact_match": false,
+      "analysis_type": "general_review",
+      "verification_checks": [
+        "Identify affected components and interfaces.",
+        "Verify physical feasibility.",
+        "Check electrical, mechanical and operational constraints.",
+        "Measure system performance before and after the change."
+      ]
+    },
+    {
+      "scenario_id": "CEIB-020",
+      "component": "Closed-loop motor controller",
+      "expected_domains": [
+        "embedded",
+        "mechanical",
+        "real_time_control",
+        "signal_processing"
+      ],
+      "predicted_domains": [
+        "electrical_power",
+        "embedded",
+        "mechanical",
+        "signal_processing"
+      ],
+      "true_positive": 3,
+      "false_positive": 1,
+      "false_negative": 1,
+      "precision": 0.75,
+      "recall": 0.75,
+      "f1_score": 0.75,
+      "exact_match": false,
+      "analysis_type": "general_review",
+      "verification_checks": [
+        "Identify affected components and interfaces.",
+        "Verify physical feasibility.",
+        "Check electrical, mechanical and operational constraints.",
+        "Measure system performance before and after the change."
+      ]
+    }
+  ],
+  "limitations": [
+    "This evaluates the rule-based engine, not the trained AI model.",
+    "Domain labels are normalized using predefined aliases.",
+    "Domain overlap does not prove engineering correctness.",
+    "Verification-check quality and physical feasibility are not scored here.",
+    "Reference labels require expert review before final research claims."
+  ]
+}

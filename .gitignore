@@ -1,0 +1,39 @@
+﻿# Python environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Secrets and environment files
+.env
+.env.*
+!.env.example
+*key*.txt
+*secret*
+
+# Logs and temporary files
+*.log
+*.tmp
+.pytest_cache/
+
+# Model checkpoints and large weights
+*.safetensors
+*.ckpt
+*.pth
+*.pt
+*.gguf
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local development backups
+backend/app/main_backup_step7.py
+
+# Runtime logs and unverified generated output
+*.log
+evaluation/predictions/omniforge_x/omniforge_x_inference_001.txt
+
+evaluation/predictions/omniforge_x/predictions.jsonl

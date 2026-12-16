@@ -1,0 +1,28 @@
+﻿{
+  "project": "OmniForge X",
+  "dataset": "omniforge_x_engineering_impact_refined_v2",
+  "augmented_dataset_id": "f71fc490-7acc-4195-b5c1-bb5a55d2d226",
+  "training_experiment_id": "53c47cdd-a07e-4419-9ba5-238894dd3b6f",
+  "finetune_job_id": "b69bf83c-cc8c-42c8-9e64-9437f63631be",
+  "base_model": "meta-llama/Llama-3.3-70B-Instruct-Reference",
+  "trained_model_name": "adaption_omniforge_x_engineering_impa",
+  "training_method": "sft",
+  "training_type": "lora",
+  "data_format": "chat",
+  "dataset_rows": 19910,
+  "hyperparameters": {
+    "lora_rank": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0,
+    "epochs": 2,
+    "learning_rate": 0.0001,
+    "batch_size": "max",
+    "evaluation_runs": 5,
+    "warmup_ratio": 0.05,
+    "weight_decay": 0.05,
+    "max_gradient_norm": 1,
+    "scheduler": "cosine",
+    "train_on_inputs": false
+  },
+  "training_status": "completed"
+}
